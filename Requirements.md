@@ -37,7 +37,7 @@ Attributes
  
 Posts of type `page` will contain the content for a single page as distinguished by its `name` which will be a param-cased version of `title`.
 
-Posts of type `post` will contain blog posts and will be available on the configured `posts` page. **Default** `/blog`
+Posts of type `post` will contain blog posts and will be available on the configured `posts` page. **Default** `/`
 
 ## Options
 
