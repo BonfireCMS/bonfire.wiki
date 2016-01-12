@@ -57,6 +57,10 @@ If site type is blog then set up the basic routing for a blog and create the use
 
 If site type is website, ask for pages, ask if user wants to include a blog, set up routing and create first blog post
 
+## Editor
+
+Markdown or WYSIWYG
+
 ## Plugins
 
 > TBD
