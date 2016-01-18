@@ -24,7 +24,6 @@ Attributes
 
  - id
  - title
- - name
  - slug
  - content
  - revisions
