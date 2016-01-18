@@ -2,7 +2,7 @@
 
 `/bonfire`
 
-Server ember application. The admin area will talk to the api
+Serves ember application. The admin area will talk to the api
 
 ## content
 
